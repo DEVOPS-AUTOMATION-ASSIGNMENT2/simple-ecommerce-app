@@ -1,7 +1,9 @@
 FROM maven:3.9.6-eclipse-temurin-17 AS build
 WORKDIR /app
 COPY pom.xml .
+COPY customer-service customer-service
 COPY inventory-service inventory-service
+COPY order-service order-service
 RUN mvn -q -pl inventory-service -am -DskipTests package
 
 FROM eclipse-temurin:17-jre

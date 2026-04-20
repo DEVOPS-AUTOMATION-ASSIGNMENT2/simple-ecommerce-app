@@ -1,0 +1,13 @@
+NAME                                 READY   STATUS             RESTARTS   AGE
+customer-service-6c8f4c859f-n9q7g    0/1     CrashLoopBackOff   3          2m18s
+inventory-service-5dbfc5db67-bjsn4   0/1     CrashLoopBackOff   3          2m17s
+order-service-b846ff75c-ccq86        0/1     CrashLoopBackOff   4          2m17s
+
+2026-04-20 09:14:52.351 ERROR 1 --- [           main] o.s.boot.SpringApplication               : Application run failed
+Caused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user "customer"
+
+2026-04-20 09:14:06.041 ERROR 1 --- [           main] o.s.boot.SpringApplication               : Application run failed
+Caused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user "inventory"
+
+2026-04-20 09:14:23.634 ERROR 1 --- [           main] o.s.boot.SpringApplication               : Application run failed
+Caused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user "orderapp"

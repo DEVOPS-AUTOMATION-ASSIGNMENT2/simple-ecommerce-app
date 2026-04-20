@@ -48,7 +48,8 @@ services:
 
   customer-service:
     build:
-      context: ./customer-service
+      context: .
+      dockerfile: customer-service/Dockerfile
     environment:
       SERVER_PORT: 8081
       SPRING_DATASOURCE_URL: jdbc:postgresql://customer-db:5432/customerdb
@@ -62,7 +63,8 @@ services:
 
   inventory-service:
     build:
-      context: ./inventory-service
+      context: .
+      dockerfile: inventory-service/Dockerfile
     environment:
       SERVER_PORT: 8082
       SPRING_DATASOURCE_URL: jdbc:postgresql://inventory-db:5432/inventorydb
@@ -76,7 +78,8 @@ services:
 
   order-service:
     build:
-      context: ./order-service
+      context: .
+      dockerfile: order-service/Dockerfile
     environment:
       SERVER_PORT: 8083
       SPRING_DATASOURCE_URL: jdbc:postgresql://order-db:5432/orderdb

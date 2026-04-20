@@ -21,7 +21,7 @@ spec:
       containers:
         - name: customer-service
           image: customer-service:latest
-          imagePullPolicy: IfNotPresent
+          #imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8081
           env:

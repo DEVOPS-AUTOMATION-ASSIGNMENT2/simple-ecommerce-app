@@ -6,6 +6,6 @@ metadata:
 data:
   CUSTOMER_SERVICE_BASE_URL: "http://customer-service:8081"
   INVENTORY_SERVICE_BASE_URL: "http://inventory-service:8082"
-  CUSTOMER_DB_URL: "jdbc:postgresql://host.docker.internal:5433/customerdb"
+  CUSTOMER_DB_URL: "jdbc:postgresql://badhost.docker.internal:5433/customerdb"
   INVENTORY_DB_URL: "jdbc:postgresql://host.docker.internal:5434/inventorydb"
   ORDER_DB_URL: "jdbc:postgresql://host.docker.internal:5435/orderdb"

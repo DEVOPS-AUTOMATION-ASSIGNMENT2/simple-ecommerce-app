@@ -9,4 +9,3 @@ data:
   CUSTOMER_DB_URL: "jdbc:postgresql://host.docker.internal:5433/customerdb"
   INVENTORY_DB_URL: "jdbc:postgresql://host.docker.internal:5434/inventorydb"
   ORDER_DB_URL: "jdbc:postgresql://host.docker.internal:5435/orderdb"
-
